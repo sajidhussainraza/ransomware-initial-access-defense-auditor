@@ -1,0 +1,50 @@
+Ransomware Initial Access Defense Auditor
+=========================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - access-surface-1: 46.0/100 (critical)
+  - access-surface-2: 54.0/100 (high)
+  - access-surface-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] access-surface-1: MFA is phishable
+  Push fatigue and AiTM kits defeat basic MFA.
+  Fix: Deploy phishing-resistant MFA for remote and admin access.
+[CRITICAL] access-surface-2: Exposed services not inventoried
+  Forgotten VPNs and RDP are ransomware entry points.
+  Fix: Inventory and scan every internet-facing service weekly.
+[CRITICAL] access-surface-3: MFA is phishable
+  Push fatigue and AiTM kits defeat basic MFA.
+  Fix: Deploy phishing-resistant MFA for remote and admin access.
+[HIGH] access-surface-1: Email authentication not enforced
+  Spoofed mail reaches staff without DMARC enforcement.
+  Fix: Enforce SPF, DKIM and DMARC at reject.
+[HIGH] access-surface-1: Patch latency not measured
+  Edge CVEs are exploited within days of disclosure.
+  Fix: Measure and cap patch latency for edge systems.
+[HIGH] access-surface-2: Office macros not blocked
+  Macro malware still delivers loaders at scale.
+  Fix: Block internet macros and enforce Mark-of-the-Web policy.
+[HIGH] access-surface-3: Email authentication not enforced
+  Spoofed mail reaches staff without DMARC enforcement.
+  Fix: Enforce SPF, DKIM and DMARC at reject.
+[HIGH] access-surface-3: Patch latency not measured
+  Edge CVEs are exploited within days of disclosure.
+  Fix: Measure and cap patch latency for edge systems.
+[MEDIUM] access-surface-1: No phishing report channel
+  Staff who cannot report cannot warn you early.
+  Fix: Provide one-click phishing reporting with feedback.
+[MEDIUM] access-surface-2: VPN not hardened
+  Single-factor VPN is a standing invitation.
+  Fix: Require MFA, geo-policy and current firmware on VPN.
+[MEDIUM] access-surface-3: No phishing report channel
+  Staff who cannot report cannot warn you early.
+  Fix: Provide one-click phishing reporting with feedback.
+[LOW] access-surface-2: Remote access not reviewed
+  Stale vendor accounts outlive their contracts.
+  Fix: Review remote and vendor access quarterly.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

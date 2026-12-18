@@ -1,0 +1,221 @@
+{
+  "tool": "ransomware-initial-access-defense-auditor",
+  "version": "1.0.0",
+  "title": "Ransomware Initial Access Defense Auditor",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "access-surface-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "access-surface-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "access-surface-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "access-surface-1",
+      "id": "exposed_services_inventoried",
+      "title": "Exposed services not inventoried",
+      "detail": "Forgotten VPNs and RDP are ransomware entry points.",
+      "fix": "Inventory and scan every internet-facing service weekly."
+    },
+    {
+      "severity": "critical",
+      "subject": "access-surface-1",
+      "id": "phishing_resistant_mfa",
+      "title": "MFA is phishable",
+      "detail": "Push fatigue and AiTM kits defeat basic MFA.",
+      "fix": "Deploy phishing-resistant MFA for remote and admin access."
+    },
+    {
+      "severity": "critical",
+      "subject": "access-surface-2",
+      "id": "exposed_services_inventoried",
+      "title": "Exposed services not inventoried",
+      "detail": "Forgotten VPNs and RDP are ransomware entry points.",
+      "fix": "Inventory and scan every internet-facing service weekly."
+    },
+    {
+      "severity": "critical",
+      "subject": "access-surface-2",
+      "id": "phishing_resistant_mfa",
+      "title": "MFA is phishable",
+      "detail": "Push fatigue and AiTM kits defeat basic MFA.",
+      "fix": "Deploy phishing-resistant MFA for remote and admin access."
+    },
+    {
+      "severity": "critical",
+      "subject": "access-surface-3",
+      "id": "exposed_services_inventoried",
+      "title": "Exposed services not inventoried",
+      "detail": "Forgotten VPNs and RDP are ransomware entry points.",
+      "fix": "Inventory and scan every internet-facing service weekly."
+    },
+    {
+      "severity": "critical",
+      "subject": "access-surface-3",
+      "id": "phishing_resistant_mfa",
+      "title": "MFA is phishable",
+      "detail": "Push fatigue and AiTM kits defeat basic MFA.",
+      "fix": "Deploy phishing-resistant MFA for remote and admin access."
+    },
+    {
+      "severity": "high",
+      "subject": "access-surface-1",
+      "id": "email_auth_enforced",
+      "title": "Email authentication not enforced",
+      "detail": "Spoofed mail reaches staff without DMARC enforcement.",
+      "fix": "Enforce SPF, DKIM and DMARC at reject."
+    },
+    {
+      "severity": "high",
+      "subject": "access-surface-1",
+      "id": "macros_blocked",
+      "title": "Office macros not blocked",
+      "detail": "Macro malware still delivers loaders at scale.",
+      "fix": "Block internet macros and enforce Mark-of-the-Web policy."
+    },
+    {
+      "severity": "high",
+      "subject": "access-surface-1",
+      "id": "patch_latency_measured",
+      "title": "Patch latency not measured",
+      "detail": "Edge CVEs are exploited within days of disclosure.",
+      "fix": "Measure and cap patch latency for edge systems."
+    },
+    {
+      "severity": "high",
+      "subject": "access-surface-2",
+      "id": "email_auth_enforced",
+      "title": "Email authentication not enforced",
+      "detail": "Spoofed mail reaches staff without DMARC enforcement.",
+      "fix": "Enforce SPF, DKIM and DMARC at reject."
+    },
+    {
+      "severity": "high",
+      "subject": "access-surface-2",
+      "id": "macros_blocked",
+      "title": "Office macros not blocked",
+      "detail": "Macro malware still delivers loaders at scale.",
+      "fix": "Block internet macros and enforce Mark-of-the-Web policy."
+    },
+    {
+      "severity": "high",
+      "subject": "access-surface-2",
+      "id": "patch_latency_measured",
+      "title": "Patch latency not measured",
+      "detail": "Edge CVEs are exploited within days of disclosure.",
+      "fix": "Measure and cap patch latency for edge systems."
+    },
+    {
+      "severity": "high",
+      "subject": "access-surface-3",
+      "id": "email_auth_enforced",
+      "title": "Email authentication not enforced",
+      "detail": "Spoofed mail reaches staff without DMARC enforcement.",
+      "fix": "Enforce SPF, DKIM and DMARC at reject."
+    },
+    {
+      "severity": "high",
+      "subject": "access-surface-3",
+      "id": "macros_blocked",
+      "title": "Office macros not blocked",
+      "detail": "Macro malware still delivers loaders at scale.",
+      "fix": "Block internet macros and enforce Mark-of-the-Web policy."
+    },
+    {
+      "severity": "high",
+      "subject": "access-surface-3",
+      "id": "patch_latency_measured",
+      "title": "Patch latency not measured",
+      "detail": "Edge CVEs are exploited within days of disclosure.",
+      "fix": "Measure and cap patch latency for edge systems."
+    },
+    {
+      "severity": "medium",
+      "subject": "access-surface-1",
+      "id": "user_reporting_channel",
+      "title": "No phishing report channel",
+      "detail": "Staff who cannot report cannot warn you early.",
+      "fix": "Provide one-click phishing reporting with feedback."
+    },
+    {
+      "severity": "medium",
+      "subject": "access-surface-1",
+      "id": "vpn_hardened",
+      "title": "VPN not hardened",
+      "detail": "Single-factor VPN is a standing invitation.",
+      "fix": "Require MFA, geo-policy and current firmware on VPN."
+    },
+    {
+      "severity": "medium",
+      "subject": "access-surface-2",
+      "id": "user_reporting_channel",
+      "title": "No phishing report channel",
+      "detail": "Staff who cannot report cannot warn you early.",
+      "fix": "Provide one-click phishing reporting with feedback."
+    },
+    {
+      "severity": "medium",
+      "subject": "access-surface-2",
+      "id": "vpn_hardened",
+      "title": "VPN not hardened",
+      "detail": "Single-factor VPN is a standing invitation.",
+      "fix": "Require MFA, geo-policy and current firmware on VPN."
+    },
+    {
+      "severity": "medium",
+      "subject": "access-surface-3",
+      "id": "user_reporting_channel",
+      "title": "No phishing report channel",
+      "detail": "Staff who cannot report cannot warn you early.",
+      "fix": "Provide one-click phishing reporting with feedback."
+    },
+    {
+      "severity": "medium",
+      "subject": "access-surface-3",
+      "id": "vpn_hardened",
+      "title": "VPN not hardened",
+      "detail": "Single-factor VPN is a standing invitation.",
+      "fix": "Require MFA, geo-policy and current firmware on VPN."
+    },
+    {
+      "severity": "low",
+      "subject": "access-surface-1",
+      "id": "access_reviews_done",
+      "title": "Remote access not reviewed",
+      "detail": "Stale vendor accounts outlive their contracts.",
+      "fix": "Review remote and vendor access quarterly."
+    },
+    {
+      "severity": "low",
+      "subject": "access-surface-2",
+      "id": "access_reviews_done",
+      "title": "Remote access not reviewed",
+      "detail": "Stale vendor accounts outlive their contracts.",
+      "fix": "Review remote and vendor access quarterly."
+    },
+    {
+      "severity": "low",
+      "subject": "access-surface-3",
+      "id": "access_reviews_done",
+      "title": "Remote access not reviewed",
+      "detail": "Stale vendor accounts outlive their contracts.",
+      "fix": "Review remote and vendor access quarterly."
+    }
+  ]
+}

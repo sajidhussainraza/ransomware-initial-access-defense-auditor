@@ -1,0 +1,28 @@
+{
+  "tool": "ransomware-initial-access-defense-auditor",
+  "version": "1.0.0",
+  "title": "Ransomware Initial Access Defense Auditor",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "access-surface-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "access-surface-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "access-surface-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}

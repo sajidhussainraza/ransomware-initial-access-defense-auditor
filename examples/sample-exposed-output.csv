@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,access-surface-1,phishing_resistant_mfa,MFA is phishable,Push fatigue and AiTM kits defeat basic MFA.,Deploy phishing-resistant MFA for remote and admin access.,48.5,D,UNGUARDED
+critical,access-surface-2,exposed_services_inventoried,Exposed services not inventoried,Forgotten VPNs and RDP are ransomware entry points.,Inventory and scan every internet-facing service weekly.,48.5,D,UNGUARDED
+critical,access-surface-3,phishing_resistant_mfa,MFA is phishable,Push fatigue and AiTM kits defeat basic MFA.,Deploy phishing-resistant MFA for remote and admin access.,48.5,D,UNGUARDED
+high,access-surface-1,email_auth_enforced,Email authentication not enforced,Spoofed mail reaches staff without DMARC enforcement.,"Enforce SPF, DKIM and DMARC at reject.",48.5,D,UNGUARDED
+high,access-surface-1,patch_latency_measured,Patch latency not measured,Edge CVEs are exploited within days of disclosure.,Measure and cap patch latency for edge systems.,48.5,D,UNGUARDED
+high,access-surface-2,macros_blocked,Office macros not blocked,Macro malware still delivers loaders at scale.,Block internet macros and enforce Mark-of-the-Web policy.,48.5,D,UNGUARDED
+high,access-surface-3,email_auth_enforced,Email authentication not enforced,Spoofed mail reaches staff without DMARC enforcement.,"Enforce SPF, DKIM and DMARC at reject.",48.5,D,UNGUARDED
+high,access-surface-3,patch_latency_measured,Patch latency not measured,Edge CVEs are exploited within days of disclosure.,Measure and cap patch latency for edge systems.,48.5,D,UNGUARDED
+medium,access-surface-1,user_reporting_channel,No phishing report channel,Staff who cannot report cannot warn you early.,Provide one-click phishing reporting with feedback.,48.5,D,UNGUARDED
+medium,access-surface-2,vpn_hardened,VPN not hardened,Single-factor VPN is a standing invitation.,"Require MFA, geo-policy and current firmware on VPN.",48.5,D,UNGUARDED
+medium,access-surface-3,user_reporting_channel,No phishing report channel,Staff who cannot report cannot warn you early.,Provide one-click phishing reporting with feedback.,48.5,D,UNGUARDED
+low,access-surface-2,access_reviews_done,Remote access not reviewed,Stale vendor accounts outlive their contracts.,Review remote and vendor access quarterly.,48.5,D,UNGUARDED

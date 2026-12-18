@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "access_surfaces": [
+    {
+      "id": "access-surface-1",
+      "criticality": "critical",
+      "phishing_resistant_mfa": true,
+      "exposed_services_inventoried": true,
+      "patch_latency_measured": true,
+      "macros_blocked": true,
+      "email_auth_enforced": true,
+      "vpn_hardened": true,
+      "user_reporting_channel": true,
+      "access_reviews_done": true
+    },
+    {
+      "id": "access-surface-2",
+      "criticality": "high",
+      "phishing_resistant_mfa": true,
+      "exposed_services_inventoried": true,
+      "patch_latency_measured": true,
+      "macros_blocked": true,
+      "email_auth_enforced": true,
+      "vpn_hardened": true,
+      "user_reporting_channel": true,
+      "access_reviews_done": true
+    },
+    {
+      "id": "access-surface-3",
+      "criticality": "medium",
+      "phishing_resistant_mfa": true,
+      "exposed_services_inventoried": true,
+      "patch_latency_measured": true,
+      "macros_blocked": true,
+      "email_auth_enforced": true,
+      "vpn_hardened": true,
+      "user_reporting_channel": true,
+      "access_reviews_done": true
+    }
+  ]
+}
